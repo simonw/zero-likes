@@ -8,6 +8,8 @@ Originally run in "Work" mode in the ChatGPT iOS app, which injected additional 
 
 Resulting video: http://static.simonwillison.net/static/2026/slop-video.mp4
 
+[The six prompts Astra used to generate the artwork](Zero-Likes-prompts.md)
+
 Astra's own README follows:
 
 ----
