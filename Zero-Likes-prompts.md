@@ -2,11 +2,11 @@
 
 Each code block contains the full prompt for one 1536 × 1024 image with three side-by-side panels. The filenames match the `render` directory in `Zero-Likes-source.zip`.
 
-I generated the first image from text alone. I then submitted the other five prompts in parallel, each with the **entire first image** (`render/0.png`) as its only reference. All six calls used `transparent_background: false`.
+I generated the first image from text alone. I then submitted the other five prompts in parallel, each with the **entire first image** ([`render/0.png`](render/0.png)) as its only reference. All six calls used `transparent_background: false`.
 
 ## 1. The kitten’s birthday
 
-Output `render/0.png` · No reference image
+Output [`render/0.png`](render/0.png) · No reference image
 
 ```text
 A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos. Almost offensively sentimental hyper-real CGI, wet fur detail, over-saturated orange and teal, blown-out golden rim light, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. The protagonist in each is the same little round fluffy orange tabby kitten in a frayed teal blue sweater, wearing a little red cone party hat with white polka dots, shabby paws, chubby baby face. He is in Dubai at dusk with Burj Khalifa visible, in his own tearjerker.
@@ -17,7 +17,7 @@ RIGHT third: an extreme frontal close up of that kitten's whole crying FACE just
 
 ## 2. The flood and the banana jet
 
-Output `render/1.png` · Reference `render/0.png`
+Output [`render/1.png`](render/1.png) · Reference [`render/0.png`](render/0.png)
 
 ```text
 Generate a new triptych from later in this film. Match the reference's same insane aesthetic, same exact dimensions and frame layouts. A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos unless specified. Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. Center important action in middle two thirds of height. No overlapping subjects across the scene boundaries. NO SHOTS REPEATED. New shots are as follows:
@@ -29,7 +29,7 @@ RIGHT third: absolute peak absurdity. Wealthy billionaire anthropomorphic fat fl
 
 ## 3. The pelican and his 47 chicks
 
-Output `render/2.png` · Reference `render/0.png`
+Output [`render/2.png`](render/2.png) · Reference [`render/0.png`](render/0.png)
 
 ```text
 Generate a new triptych from later in this film. Match the reference's same insane aesthetic, same exact dimensions and frame layouts. A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos unless specified. Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. Center important action in middle two thirds of height. No overlapping subjects across the scene boundaries. NO SHOTS REPEATED. New shots are as follows:
@@ -41,7 +41,7 @@ RIGHT third: zoom out full-body, dynamic action photo of the same heroic white m
 
 ## 4. The rescue and the first like
 
-Output `render/3.png` · Reference `render/0.png`
+Output [`render/3.png`](render/3.png) · Reference [`render/0.png`](render/0.png)
 
 ```text
 Generate a new triptych from later in this film. Match the reference's same insane aesthetic, same exact dimensions and frame layouts. A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos unless specified. Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. Center important action in middle two thirds of height. No overlapping subjects across the scene boundaries. NO SHOTS REPEATED. New shots are as follows:
@@ -53,7 +53,7 @@ RIGHT third: Tight shot, heartwarming miracle. The adorable little orange kitten
 
 ## 5. The CEO of Water
 
-Output `render/4.png` · Reference `render/0.png`
+Output [`render/4.png`](render/4.png) · Reference [`render/0.png`](render/0.png)
 
 ```text
 Generate a new triptych from later in this film. Match the reference's same insane aesthetic, same exact dimensions and frame layouts. A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos unless specified. Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. Center important action in middle two thirds of height. No overlapping subjects across the scene boundaries. NO SHOTS REPEATED. New shots are as follows:
@@ -65,7 +65,7 @@ RIGHT third: Comedic low angle medium portrait of the same crowned adult orange 
 
 ## 6. Gary the dolphin
 
-Output `render/5.png` · Reference `render/0.png`
+Output [`render/5.png`](render/5.png) · Reference [`render/0.png`](render/0.png)
 
 ```text
 Generate a new triptych from later in this film. Match the reference's same insane aesthetic, same exact dimensions and frame layouts. A borderless cinematic triptych for a viral vertical short. The whole sheet is a LANDSCAPE 3:2 image. EXACTLY THREE equal-width vertical photographs side by side that touch at the 1/3 and 2/3 marks, NO gutters, NO borders, NO labels. Each photograph a totally different shot in the same crazy expensive-looking AI animal meme movie. Each crop will be used separately. Absolutely no typography, no writing, no logos unless specified. Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. Center important action in middle two thirds of height. No overlapping subjects across the scene boundaries. NO SHOTS REPEATED. New shots are as follows:
