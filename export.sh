@@ -1,0 +1,2 @@
+set -eo pipefail
+OMP_NUM_THREADS=7 ./film | ffmpeg -hide_banner -v error -y -s 720x1280 -r 30 -pix_fmt rgb24 -f rawvideo -i - -i mix.wav -filter:v "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1" -map 0:v:0 -map 1:a:0 -c:v libx264 -profile:v high -level:v 3.1 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -g 60 -crf 17.5 -threads 6 -preset fast -c:a aac -b:a 192k -ar 48000 -metadata title="Zero Likes" -metadata comment="An AI-generated short. No dolphins were fired in the making of this film." -movflags +faststart Zero-Likes.mp4
