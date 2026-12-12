@@ -1,5 +1,17 @@
 # Zero Likes
 
+The scripts used by GPT-6.3 Astra Ultra in response to this prompt:
+
+> `Make the most AI-slop video you possibly can
+
+Originally run in "Work" mode in the ChatGPT iOS app, which injected additional context that included a reference to the pelican on a bicycle benchmark.
+
+Resulting video: http://static.simonwillison.net/static/2026/slop-video.mp4
+
+Astra's own README follows:
+
+----
+
 A 30-second animated short rendered on the CPU from six AI-generated triptychs. The artwork, masks, caption states and mixed audio are included. You can render the movie offline.
 
 ## Run the original renderer
